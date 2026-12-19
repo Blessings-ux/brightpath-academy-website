@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
 import { Notice, fallbackNotices } from "./data";
 
-const headers = { "Content-Type": "application/json", Accept: "application/json" };
+const API = import.meta.env.VITE_API_URL ?? "http://127.0.0.1:8000";
+const headers = { "Content-Type": "application/json", Accept: "application/json", "ngrok-skip-browser-warning": "1" };
 
 // Ask Laravel for notices. If it is not running, show the sample notices.
 export function useNotices() {
   const [notices, setNotices] = useState<Notice[]>(fallbackNotices);
   useEffect(() => {
-    fetch("/api/notices", { headers })
+    fetch(API +"/api/notices", { headers })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((data: Notice[]) => data.length && setNotices(data))
       .catch(() => {});
@@ -18,7 +19,7 @@ export function useNotices() {
 // Send a form to Laravel. Returns true if it worked.
 export async function send(path: string, data: object): Promise<boolean> {
   try {
-    const r = await fetch(path, { method: "POST", headers, body: JSON.stringify(data) });
+    const r = await fetch(API + path, { method: "POST", headers, body: JSON.stringify(data) });
     return r.ok;
   } catch {
     return false;
