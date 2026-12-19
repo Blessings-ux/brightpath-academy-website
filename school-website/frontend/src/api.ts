@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Notice, fallbackNotices } from "./data";
 
-const API = import.meta.env.VITE_API_URL ?? "http://127.0.0.1:8000";
+export const API = import.meta.env.VITE_API_URL ?? "http://127.0.0.1:8000";
 const headers = { "Content-Type": "application/json", Accept: "application/json", "ngrok-skip-browser-warning": "1" };
 
 // Ask Laravel for notices. If it is not running, show the sample notices.

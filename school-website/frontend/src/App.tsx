@@ -7,6 +7,7 @@ import CampusLife from "./pages/CampusLife";
 import Notices from "./pages/Notices";
 import Admissions from "./pages/Admissions";
 import Contact from "./pages/Contact";
+import Admin from "./pages/Admin";
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/admissions" element={<Admissions />} />
         <Route path="/contact" element={<Contact />} />
       </Route>
+      <Route path="/admin" element={<Admin />} />
     </Routes>
   );
 }
