@@ -19,7 +19,7 @@ class NoticeSeeder extends Seeder
         ];
 
         foreach ($rows as [$date, $cat, $title, $body]) {
-            Notice::create(['notice_date' => $date, 'category' => $cat, 'title' => $title, 'body' => $body]);
+            Notice::firstOrCreate(['title' => $title], ['notice_date' => $date, 'category' => $cat, 'body' => $body]);
         }
     }
 }
