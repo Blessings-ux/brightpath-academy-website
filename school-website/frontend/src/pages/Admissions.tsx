@@ -16,7 +16,7 @@ export default function Admissions() {
 
   return (
     <>
-      <PageHero eyebrow="Admissions 2025 – 2026" title="Join our school family" text="Applying is simple. Here is how it works and what to prepare." img="walk.jpg" />
+      <PageHero eyebrow="Admissions 2027 – 2028" title="Join our school family" text="Applying is simple. Here is how it works and what to prepare." img="walk.jpg" />
       <Section eyebrow="How to apply" title="Four simple steps" tint>
         <ol className="grid-4">
           {steps.map(([t, p], i) => (

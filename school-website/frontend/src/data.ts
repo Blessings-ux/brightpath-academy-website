@@ -2,12 +2,12 @@ export type Notice = { id: number; notice_date: string; category: "Admission" | 
 
 // Used if the Laravel backend is not running yet
 export const fallbackNotices: Notice[] = [
-  { id: 1, notice_date: "2026-12-12", category: "Admission", title: "Admission open for 2025–2026", body: "Applications are now open for all classes." },
-  { id: 2, notice_date: "2026-12-18", category: "Event", title: "Parent–Teacher meeting", body: "Saturday, 10:00 am. All parents are invited." },
-  { id: 3, notice_date: "2027-01-08", category: "Academic", title: "Term 1 begins", body: "Students return in full uniform." },
-  { id: 4, notice_date: "2027-01-20", category: "Event", title: "Annual sports day", body: "Houses compete across track and field." },
-  { id: 5, notice_date: "2027-02-05", category: "Academic", title: "Science fair", body: "Student projects open to visitors." },
-  { id: 6, notice_date: "2027-02-22", category: "Admission", title: "Open day and campus tour", body: "Meet our teachers and see classes in action." },
+  { id: 1, notice_date: "2027-12-12", category: "Admission", title: "Admission open for 2027-2028", body: "Applications are now open for all classes." },
+  { id: 2, notice_date: "2027-12-18", category: "Event", title: "Parent–Teacher meeting", body: "Saturday, 10:00 am. All parents are invited." },
+  { id: 3, notice_date: "2028-01-08", category: "Academic", title: "Term 1 begins", body: "Students return in full uniform." },
+  { id: 4, notice_date: "2028-01-20", category: "Event", title: "Annual sports day", body: "Houses compete across track and field." },
+  { id: 5, notice_date: "2028-02-05", category: "Academic", title: "Science fair", body: "Student projects open to visitors." },
+  { id: 6, notice_date: "2028-02-22", category: "Admission", title: "Open day and campus tour", body: "Meet our teachers and see classes in action." },
 ];
 
 export const features = [
@@ -87,7 +87,7 @@ export const steps = [
 ];
 
 export const faqs = [
-  ["Which classes have open seats?", "Nursery to Class 11 for 2025 – 2026."],
+  ["Which classes have open seats?", "Nursery to Class 11 for 2027 – 2028."],
   ["What documents are needed?", "Birth certificate, previous report, photos and parent ID."],
   ["Can we visit before applying?", "Yes, book a campus tour with the form."],
   ["Are scholarships available?", "Merit and need-based support is offered."],

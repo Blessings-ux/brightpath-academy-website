@@ -11,7 +11,7 @@ export default function Home() {
       <section className="hero">
         <div className="container two-col">
           <div>
-            <p className="eyebrow">Admissions open 2025 – 2026</p>
+            <p className="eyebrow">Admissions open 2027 – 2028</p>
             <h1 className="big">Learn. Grow. <span>Succeed.</span></h1>
             <p className="lead">At BrightPath Academy we nurture young minds with quality education, moral values and a modern learning environment, so every student can build a brighter tomorrow.</p>
             <div className="actions">
