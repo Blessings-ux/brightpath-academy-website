@@ -124,3 +124,21 @@ blockquote{font-family:"Playfair Display",serif;color:var(--navy);font-size:1.2r
   .features h3{font-size:.95rem}
   .features p{font-size:.78rem;line-height:1.4}
 }
+
+/* ---- Mobile: stats side by side + tighter spacing ---- */
+@media(max-width:900px){
+  /* dark blue band: 2 per row, last one centered on its own row */
+  .band .grid-5{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}
+  .band .grid-5 > div:last-child{grid-column:1 / -1}
+}
+
+@media(max-width:520px){
+  /* "25+ Years of excellence" stats: 2 per row */
+  .grid-2:has(.stat){grid-template-columns:1fr 1fr;gap:1.2rem 1rem}
+  .stat b{font-size:1.7rem}
+
+  /* smaller numbers and less empty space */
+  .band{padding:2rem 0}
+  .band b{font-size:1.8rem}
+  .section{padding:3rem 0}
+}
