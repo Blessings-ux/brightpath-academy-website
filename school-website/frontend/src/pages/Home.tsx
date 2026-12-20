@@ -26,7 +26,7 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="container grid-4 pull-up">
+      <div className="container grid-4 pull-up features">
         {features.map(([t, p]) => <Card key={t} title={t} text={p} />)}
       </div>
 

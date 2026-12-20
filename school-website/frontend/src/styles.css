@@ -101,3 +101,26 @@ blockquote{font-family:"Playfair Display",serif;color:var(--navy);font-size:1.2r
 .grid-footer a:hover{color:#fff}.grid-footer .brand{flex-direction:row}
 .copy{border-top:1px solid #1b2c63;margin-top:2rem;padding:1.2rem 0;font-size:.8rem}
 @media(max-width:900px){.grid-footer{grid-template-columns:1fr 1fr}}
+
+/* Hamburger button: hidden on computers */
+.menu-btn{display:none;flex-direction:column;gap:5px;background:none;border:0;padding:.6rem;cursor:pointer}
+.menu-btn span{display:block;width:24px;height:3px;border-radius:2px;background:var(--navy)}
+
+@media(max-width:900px){
+  .header .row{flex-wrap:nowrap}
+  .menu-btn{display:flex}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:1rem 4%;flex-direction:column;align-items:stretch;gap:.2rem;box-shadow:0 12px 24px #0b2a6f1a}
+  nav.open{display:flex}
+  nav a:not(.btn){padding:.8rem 1rem}
+  nav .btn{text-align:center;margin-top:.5rem}
+}
+
+/* Feature cards: 2x2 grid on phones */
+@media(max-width:520px){
+  .features{grid-template-columns:1fr 1fr;gap:.7rem}
+  .features .card{padding:.9rem}
+  .features .dot{width:32px;height:32px;margin-bottom:.6rem}
+  .features .dot::after{inset:11px}
+  .features h3{font-size:.95rem}
+  .features p{font-size:.78rem;line-height:1.4}
+}

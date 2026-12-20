@@ -1,5 +1,5 @@
 import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 const links = [
   ["/", "Home"], ["/about", "About"], ["/academics", "Academics"], ["/campus-life", "Campus Life"],
@@ -8,7 +8,12 @@ const links = [
 
 export default function Layout() {
   const { pathname } = useLocation();
-  useEffect(() => { window.scrollTo(0, 0)}, [pathname]);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    setOpen(false);
+  }, [pathname]);
 
   return (
     <>
@@ -24,7 +29,16 @@ export default function Layout() {
             <span className="logo" />
             <span><strong>BrightPath Academy</strong><small>Learn · Grow · Succeed</small></span>
           </Link>
-          <nav>
+          <button
+            className="menu-btn"
+            aria-label="Menu"
+            aria-expanded={open}
+            aria-controls="main-nav"
+            onClick={() => setOpen(!open)}
+          >
+            <span /><span /><span />
+          </button>
+          <nav id="main-nav" className={open ? "open" : ""}>
             {links.map(([to, label]) => (
               <NavLink key={to} to={to} end={to === "/"}>{label}</NavLink>
             ))}
@@ -43,7 +57,7 @@ export default function Layout() {
           <div><h4>Admissions</h4><Link to="/admissions">Apply online</Link><Link to="/contact">Campus tour</Link><Link to="/admissions">Fees and dates</Link><Link to="/admissions">FAQ</Link></div>
           <div><h4>Contact</h4><span>BrightPath, Kutus</span><span>+254 1234 567 890</span><span>info@brightpathacademy.edu</span></div>
         </div>
-        <div className="container copy">© 2025 BrightPath Academy. All rights reserved.</div>
+        <div className="container copy">© 2026 BrightPath Academy. All rights reserved.</div>
       </footer>
     </>
   );

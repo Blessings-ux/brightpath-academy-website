@@ -10,7 +10,7 @@ class NoticeSeeder extends Seeder
     public function run(): void
     {
         $rows = [
-            ['2026-12-12', 'Admission', 'Admission open for 2025–2026', 'Applications are now open for all classes.'],
+            ['2026-12-12', 'Admission', 'Admission open for 2027-2028', 'Applications are now open for all classes.'],
             ['2026-12-18', 'Event', 'Parent–Teacher meeting', 'Saturday, 10:00 am. All parents are invited.'],
             ['2027-01-08', 'Academic', 'Term 1 begins', 'Students return in full uniform.'],
             ['2027-01-20', 'Event', 'Annual sports day', 'Houses compete across track and field.'],
